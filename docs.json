@@ -253,6 +253,86 @@
     {
       "source": "/home/why-tac/cross-chain-messaging",
       "destination": "/why-tac/cross-chain-operations/cross-chain-messaging"
+    },
+    {
+      "source": "/build/sdk/introduction",
+      "destination": "/sdk/overview"
+    },
+    {
+      "source": "/build/smart-contracts/tools/hardhat",
+      "destination": "/ecosystem/development-tools/hardhat"
+    },
+    {
+      "source": "/build/smart-contracts/tools/foundry",
+      "destination": "/ecosystem/development-tools/foundry"
+    },
+    {
+      "source": "/core-concepts/cross-chain-operations/transaction-lifecycle",
+      "destination": "/why-tac/cross-chain-operations/transaction-lifecycle"
+    },
+    {
+      "source": "/build/tooling/bridge",
+      "destination": "/ecosystem/bridge"
+    },
+    {
+      "source": "/build/proxy/introduction",
+      "destination": "/proxies/introduction"
+    },
+    {
+      "source": "/build/tooling/contract-addresses",
+      "destination": "/ecosystem/contract-addresses"
+    },
+    {
+      "source": "/build/tooling/faucet",
+      "destination": "/ecosystem/faucet"
+    },
+    {
+      "source": "/build/network-info",
+      "destination": "/ecosystem/network-info"
+    },
+    {
+      "source": "/home/get-started/what-is-tac",
+      "destination": "/why-tac/overview/what-is-tac"
+    },
+    {
+      "source": "/core-concepts/overview/what-is-tac",
+      "destination": "/why-tac/overview/what-is-tac"
+    },
+    {
+      "source": "/core-concepts/what-is-tac",
+      "destination": "/why-tac/overview/what-is-tac"
+    },
+    {
+      "source": "/core-concepts/cross-chain-messaging",
+      "destination": "/why-tac/cross-chain-operations/cross-chain-messaging"
+    },
+    {
+      "source": "/home/core-concepts/cross-chain-messaging",
+      "destination": "/why-tac/cross-chain-operations/cross-chain-messaging"
+    },
+    {
+      "source": "/core-concepts/cross-chain-operations/cross-chain-messaging",
+      "destination": "/why-tac/cross-chain-operations/cross-chain-messaging"
+    },
+    {
+      "source": "/get-started/architecture",
+      "destination": "/why-tac/overview/architecture"
+    },
+    {
+      "source": "/home/get-started/architecture",
+      "destination": "/why-tac/overview/architecture"
+    },
+    {
+      "source": "/core-concepts/overview/security",
+      "destination": "/why-tac/overview/security"
+    },
+    {
+      "source": "/core-concepts/components/tac-evm-layer",
+      "destination": "/why-tac/components/tac-evm-layer"
+    },
+    {
+      "source": "/build/proxy/usage/message-flow",
+      "destination": "/proxies/custom-proxy/message-flow"
     }
   ],
   "logo": {
