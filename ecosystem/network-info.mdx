@@ -12,20 +12,22 @@ description: "The chain parameters for TAC networks"
     | Parameter | Value |
     |-----------|--------|
     | **Network Name** | TAC Mainnet |
-    | **RPC Endpoint** | `https://rpc-public.tac.build` |
+    | **RPC Endpoint** | `https://rpc.tac.build` |
     | **Chain ID** | `239` |
     | **Currency Symbol** | TAC |
     | **Block Explorer** | [https://explorer.tac.build](https://explorer.tac.build) |
     | **Fee Schema** | EIP-1559 |
     | **Block Time** | < 2 seconds |
 
-      ### Quick Add to Wallet
+    Use `https://rpc.tac.build` for new configurations. Both addresses route to TAC’s public mainnet nodes, so existing configurations using `https://rpc-public.tac.build` can stay as they are.
+
+    ### Quick Add to Wallet
     
     ```json
     {
       "chainId": "0xEF",
       "chainName": "TAC Mainnet",
-      "rpcUrls": ["https://rpc-public.tac.build"],
+      "rpcUrls": ["https://rpc.tac.build"],
       "nativeCurrency": {
         "name": "TAC",
         "symbol": "TAC",
