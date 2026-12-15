@@ -1,18 +1,29 @@
 ---
 title: Bug Bounty Program
-description: We are ready to reward independent security researchers to review our systems and responsibly disclose vulnerabilities
+description: TAC accepts only High or Critical vulnerabilities that affect the network as a whole or allow unauthorized access to someone else’s assets.
 ---
 
-Send your findings directly to:
+## What qualifies
 
-**info@tac.build** with CC at **tech@tac.build**.
+The program covers TAC EVM smart contracts and the TAC EVM node. **TON (TVM) smart contracts are out of scope.**
 
-We accept vulnerability reports across the following guidelines:
-1. [EVM Smart Contracts](/bug-bounty/templates/guide-evm-contracts)
-2. [EVM Node](/bug-bounty/templates/guide-evm-node)
-3. [TVM (TON) Smart Contracts](/bug-bounty/templates/guide-tvm-contracts)
+Submit a report only if the vulnerability is **High or Critical** and has at least one of these impacts.
+
+- **Network-wide disruption or loss of integrity.** The issue could halt the TAC chain, prevent the network from reaching consensus, or cause the network to accept invalid state changes.
+- **Unauthorized access to someone else’s assets.** The issue could let someone control, transfer, or withdraw another user’s or the protocol’s funds without permission. A single affected account is enough.
+
+**Please do not submit Low, Medium, or informational findings.** Issues limited to your own account or an isolated node are out of scope unless they can cause one of the impacts above.
+
+## How to report
+
+Explain who would be affected and what could happen. Use an isolated test environment and accounts you control to demonstrate the impact. Do not disrupt the live network or access anyone else’s assets.
+
+Choose the report template for the affected component.
+
+- [EVM Smart Contracts](/bug-bounty/templates/guide-evm-contracts)
+- [EVM Node](/bug-bounty/templates/guide-evm-node)
+
+Send your report privately to **info@tac.build** and cc **tech@tac.build**. Keep the vulnerability confidential until it is resolved.
 
 [Terms](https://tac.build/bug-bounty-program-policy-terms-and-conditions) apply.
 The TAC Foundation reserves the right of final interpretation for all bug bounty submissions and reward distributions.
-
-_To protect our users, please encrypt your report if it contains sensitive data and refrain from disclosing the vulnerability publicly until it has been resolved._

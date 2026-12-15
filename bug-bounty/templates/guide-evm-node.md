@@ -11,6 +11,8 @@ Tools: Hardhat (EVM side), Cosmos REST API, Go node source.
 
 ## Report Template
 
+Submit only High or Critical findings that meet the [bug bounty scope](/bug-bounty/overview).
+
 ```
 SECURITY VULNERABILITY REPORT
 <Network> — <Severity> <Class> in <Component>
@@ -71,7 +73,7 @@ Scaling economics:
 IMPACT ASSESSMENT
 ===============================
 
-Severity: <CRITICAL | HIGH | MEDIUM | LOW>
+Severity: <CRITICAL | HIGH>
 
   1. <impact point>
   2. <impact point>

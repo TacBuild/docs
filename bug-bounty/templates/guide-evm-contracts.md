@@ -10,6 +10,8 @@ chains (TAC, Ethereum, etc.). Some of them are available [here](/ecosystem/netwo
 
 ## Report Template
 
+Submit only High or Critical findings that meet the [bug bounty scope](/bug-bounty/overview).
+
 ```
 SECURITY VULNERABILITY REPORT
 <Protocol> — <Severity> <Class> in <ContractName>
@@ -73,7 +75,7 @@ Scaling:
 IMPACT ASSESSMENT
 ===============================
 
-Severity: <CRITICAL | HIGH | MEDIUM | LOW>
+Severity: <CRITICAL | HIGH>
 
   1. <point>
   2. <point>

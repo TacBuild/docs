@@ -221,8 +221,7 @@
             "group": "Templates",
             "pages": [
               "bug-bounty/templates/guide-evm-contracts",
-              "bug-bounty/templates/guide-evm-node",
-              "bug-bounty/templates/guide-tvm-contracts"
+              "bug-bounty/templates/guide-evm-node"
             ]
           }
         ]
