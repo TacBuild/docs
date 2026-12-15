@@ -332,6 +332,10 @@
     {
       "source": "/build/proxy/usage/message-flow",
       "destination": "/proxies/custom-proxy/message-flow"
+    },
+    {
+      "source": "/get-started/introduction",
+      "destination": "/quickstart/overview"
     }
   ],
   "logo": {
